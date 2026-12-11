@@ -1,0 +1,18 @@
+import java.util.Arrays;
+public class Main
+{
+	public static void main(String[] args) {
+		int sales[]={10,20,30};
+		int n=sales.length;
+		
+		long prefix[]=new long[n];
+		prefix[0]=sales[0];
+		
+		for(int i=1;i<n;i++)
+		{
+		    prefix[i]=prefix[i-1]+sales[i];
+		}
+		System.out.println(Arrays.toString(prefix));
+	}
+		
+}

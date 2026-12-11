@@ -1,0 +1,14 @@
+import java.util.HashSet;
+import java.util.*;
+
+public class Main
+{
+	public static void main(String[] args) {
+	    HashSet<Integer>set=new HashSet<>();
+	    set.add(1);
+	    set.add(2);
+	    set.add(1);
+	    System.out.println("Hashset size is:"+set.size());
+	    System.out.println("elements in hashset is:"+set);
+	}
+}

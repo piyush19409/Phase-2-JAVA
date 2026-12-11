@@ -1,0 +1,11 @@
+import java.util.HashSet;
+import java.util.*;
+
+public class Main
+{
+	public static void main(String[] args) {
+	    HashSet<Integer>set=new HashSet<>();
+	    set.addAll(Arrays.asList(101,204,320,450,875));
+	    System.out.println(set.contains(450));
+	}
+}
